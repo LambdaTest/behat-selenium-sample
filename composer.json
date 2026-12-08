@@ -1,7 +1,7 @@
 {
   "require": {
-    "behat/behat": "^3.26",
-    "php-webdriver/webdriver": "^1.15",
+    "behat/behat": "^4.1",
+    "php-webdriver/webdriver": "^1.16",
     "symfony/yaml": "*",
     "ext-zip": "*"
   },
@@ -10,9 +10,9 @@
   },
   "scripts": {
     "test": "composer single  && composer parallel",
-    "single": "./bin/behat --config=config/single.conf.yml",
-    "parallel": "CONFIG_FILE=config/parallel.conf.yml /usr/bin/env php exec-parallel.php",
-    "smartui-single": "./bin/behat --config=config/smartui-single.conf.yml"
+    "single": "./bin/behat --config=config/single.conf.php",
+    "parallel": "CONFIG_FILE=config/parallel.conf.php /usr/bin/env php exec-parallel.php",
+    "smartui-single": "./bin/behat --config=config/smartui-single.conf.php"
   },
   "autoload": {
     "classmap": [

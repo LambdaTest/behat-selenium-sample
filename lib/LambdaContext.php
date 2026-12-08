@@ -46,7 +46,7 @@ class LambdaContext implements Behat\Behat\Context\Context
         self::$driver = RemoteWebDriver::create($url, $caps, 120000, 120000);
     }
 
-    /** @AfterFeature */
+    #[\Behat\Hook\AfterFeature]
     public static function tearDown()
     {
         if(self::$driver)
